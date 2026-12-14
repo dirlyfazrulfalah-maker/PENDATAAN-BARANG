@@ -3,12 +3,12 @@
 @section('content')
     <div class="bg-white p-4 rounded shadow-sm" style="max-width: 600px;">
         <div class="d-flex justify-content-between align-items-center mb-3">
-            <h5 class="fw-bold mb-0">Detail Informasi Produk</h5>
+            <h5 class="fw-bold mb-0">Detail Informasi Produk x</h5>
             <a href="{{ route('produk.index') }}" class="btn btn-sm btn-secondary">Kembali</a>
         </div>
         <table class="table table-bordered">
             <tr>
-                <th width="35%">Nama Produk s</th>
+                <th width="35%">Nama Produk</th>
                 <td>{{ $produk->nama_produk }}</td>
             </tr>
             <tr>
