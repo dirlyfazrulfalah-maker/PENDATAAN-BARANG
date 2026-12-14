@@ -8,7 +8,7 @@
         </div>
         <table class="table table-bordered">
             <tr>
-                <th width="35%">Nama Produk Xyz</th>
+                <th width="35%">Nama Produk </th>
                 <td>{{ $produk->nama_produk }}</td>
             </tr>
             <tr>
