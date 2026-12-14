@@ -4,7 +4,7 @@
 <!-- Banner Peringatan Otomatis -->
 @if($expired > 0)
     <div class="alert-banner-danger">
-        <strong>🚨 PERINGATAN KEDALUWARSA:</strong> Terdapat <strong>{{ $expired }} bahan kimia</strong> yang sudah melewati tanggal kedaluwarsa! Harap segera dipisahkan.
+        <strong>🚨 PERINGATAN KEDALUWARSA:</strong> Terdapat <strong>{{ $expired }} bahan kimia we</strong> yang sudah melewati tanggal kedaluwarsa! Harap segera dipisahkan.
     </div>
 @endif
 
